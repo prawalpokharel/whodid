@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whodid"
+version = "0.1.0"
+description = "git blame for your cloud: who created or changed a resource, when, and how. Works with AWS, Azure and Google Cloud."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Prawal Pokharel" }]
+keywords = ["aws", "azure", "gcp", "cloudtrail", "audit-log", "cli", "devops"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.optional-dependencies]
+aws = ["boto3>=1.26"]
+dev = ["pytest>=7", "boto3>=1.26"]
+
+[project.urls]
+Homepage = "https://github.com/prawalpokharel/whodid"
+Issues = "https://github.com/prawalpokharel/whodid/issues"
+
+[project.scripts]
+whodid = "whodid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

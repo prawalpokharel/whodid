@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/prawalpokharel/whodid/actions/workflows/tests.yml/badge.svg)](https://github.com/prawalpokharel/whodid/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/prawalpokharel/whodid/blob/main/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/whodid.svg)](https://pypi.org/project/whodid/)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 
 `git blame` for your cloud. Give it a resource and it tells you who created or changed it, when, and with what tool. Works with **AWS**, **Azure** and **Google Cloud**.
@@ -40,17 +41,19 @@ The table shows who, when, which operation and how. It does not show what the ch
 
 ## Install
 
-Requires Python 3.9 or newer. [pipx](https://pipx.pypa.io) keeps it isolated from your other Python packages. Plain `pip install` takes the same arguments.
+Requires Python 3.9 or newer.
 
 ```bash
 # AWS (adds boto3)
-pipx install "whodid[aws] @ git+https://github.com/prawalpokharel/whodid.git"
+pip install "whodid[aws]"
 
 # Azure or Google Cloud only (no dependencies)
-pipx install git+https://github.com/prawalpokharel/whodid.git
+pip install whodid
 ```
 
-`whodid` is not published on PyPI. `pip install whodid` does not install this project; use the commands above.
+[pipx](https://pipx.pypa.io) keeps it isolated from your other Python packages and takes the same arguments: `pipx install "whodid[aws]"`.
+
+To try the latest unreleased code, install from GitHub instead: `pip install "whodid[aws] @ git+https://github.com/prawalpokharel/whodid.git"`.
 
 ## Use
 

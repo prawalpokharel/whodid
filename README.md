@@ -1,7 +1,7 @@
 # whodid
 
 [![tests](https://github.com/prawalpokharel/whodid/actions/workflows/tests.yml/badge.svg)](https://github.com/prawalpokharel/whodid/actions/workflows/tests.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/prawalpokharel/whodid/blob/main/LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 
 `git blame` for your cloud. Give it a resource and it tells you who created or changed it, when, and with what tool. Works with **AWS**, **Azure** and **Google Cloud**.
@@ -179,8 +179,8 @@ Other limits:
 
 ## Contributing
 
-Contributions are welcome, and small ones are the most useful: a user agent that is classified wrongly, an identity that prints badly, an error message that left you guessing. Each cloud is a back end behind one small interface, so adding another cloud does not touch the existing ones. [CONTRIBUTING.md](CONTRIBUTING.md) covers setup, tests, detection rules and new back ends. Security reports: see [SECURITY.md](SECURITY.md).
+Contributions are welcome, and small ones are the most useful: a user agent that is classified wrongly, an identity that prints badly, an error message that left you guessing. Each cloud is a back end behind one small interface, so adding another cloud does not touch the existing ones. [CONTRIBUTING.md](https://github.com/prawalpokharel/whodid/blob/main/CONTRIBUTING.md) covers setup, tests, detection rules and new back ends. Security reports: see [SECURITY.md](https://github.com/prawalpokharel/whodid/blob/main/SECURITY.md).
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/prawalpokharel/whodid/blob/main/LICENSE)

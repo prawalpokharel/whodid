@@ -13,10 +13,20 @@ license-files = ["LICENSE"]
 authors = [{ name = "Prawal Pokharel" }]
 keywords = ["aws", "azure", "gcp", "cloudtrail", "audit-log", "cli", "devops"]
 classifiers = [
+    "Development Status :: 3 - Alpha",
     "Environment :: Console",
     "Intended Audience :: Developers",
     "Intended Audience :: System Administrators",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
     "Topic :: System :: Systems Administration",
 ]
 dependencies = []
@@ -27,6 +37,7 @@ dev = ["pytest>=7", "boto3>=1.26"]
 
 [project.urls]
 Homepage = "https://github.com/prawalpokharel/whodid"
+Source = "https://github.com/prawalpokharel/whodid"
 Issues = "https://github.com/prawalpokharel/whodid/issues"
 
 [project.scripts]

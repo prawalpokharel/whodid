@@ -96,6 +96,10 @@ Prefer the standard library and the vendor's own CLI for credentials over a new 
 - A `--since` and `--until` pair for exact time windows
 - New back ends, such as Kubernetes audit logs or the GitHub audit log
 
+## Releasing
+
+For maintainers. Change the version in `pyproject.toml` and `src/whodid/__init__.py`, merge, then publish a GitHub release tagged `v<version>`. The `publish` workflow runs the tests, builds the package and uploads it to PyPI through [trusted publishing](https://docs.pypi.org/trusted-publishers/); no API token is stored anywhere.
+
 ## License
 
 By contributing, you agree that your contribution is licensed under the [MIT License](LICENSE).

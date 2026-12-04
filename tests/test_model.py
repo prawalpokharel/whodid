@@ -52,3 +52,13 @@ def test_format_timestamp_converts_to_utc():
 )
 def test_path_segment_match(path, wanted, expected):
     assert path_segment_match(path, wanted) is expected
+
+
+def test_the_package_version_matches_pyproject():
+    import pathlib
+    import re
+
+    import whodid
+
+    text = (pathlib.Path(__file__).parent.parent / "pyproject.toml").read_text()
+    assert re.search(r'^version = "(.+)"$', text, re.MULTILINE).group(1) == whodid.__version__
